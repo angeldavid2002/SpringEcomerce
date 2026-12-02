@@ -445,7 +445,7 @@ Unknown email, wrong password and inactive user all return the same `401` with
 | Resource | Base path | Endpoints |
 | --- | --- | ---: |
 | Auth | `/auth` | 2 |
-| Categories | `/categories` | 8 |
+| Categories | `/categories` | 7 |
 | Products | `/products` | 8 |
 | Inventories | `/inventories` | 9 |
 | Users | `/users` | 9 |
